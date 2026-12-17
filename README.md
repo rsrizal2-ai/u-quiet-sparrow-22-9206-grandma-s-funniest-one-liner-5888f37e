@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/rsrizal2-ai/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/rsrizal2-ai/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 
-Entry for the make.fun bounty [Grandma's Funniest One-Liner](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e): Grandma Removed Your Uncle From the Family Chat.
+Entry for the make.fun bounty [Grandma's Funniest One-Liner](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e): Grandma Named the Neighbor's Cat After You.
+
+> Sweetie, the neighbor's cat visits my porch every day, so I named him after you—now at least one of you shows up.
+
+113 of 120 characters. The sweet opening and everyday porch visitor set up a classic Grandma guilt trip, with the punchline saved for the final words — a fresh angle away from the usual bingo, soup, casserole, and caps-lock jokes, and clear in a single read.
 
 ## Run it
 
@@ -13,7 +17,7 @@ node main.ts
 cat /output/entry.txt
 ```
 
-Requires Node 22.18 or later (TypeScript runs as-is). The program writes the entry (1–120 characters, per the gate) to `/output/entry.txt`.
+Requires Node 22.18 or later (TypeScript runs as-is). The program validates that the entry is a single line of 1–120 characters, then writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set).
 
 ---
 
