@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [Grandma's Funniest One-Liner](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e): Grandma Named the Neighbor's Cat After You.
 
-> Sweetie, the neighbor's cat visits my porch every day, so I named him after you—now at least one of you shows up.
+> Sweetie, the neighbor's cat comes by every morning, so I named him after you—now at least one of you still shows up.
 
-113 of 120 characters. The sweet opening and everyday porch visitor set up a classic Grandma guilt trip, with the punchline saved for the final words — a fresh angle away from the usual bingo, soup, casserole, and caps-lock jokes, and clear in a single read.
+116 of 120 characters. The sweet opening and everyday morning visitor set up a classic Grandma guilt trip, with the punchline saved for the final words — a fresh angle away from the usual bingo, soup, casserole, and caps-lock jokes, and clear in a single read.
 
 ## Run it
 

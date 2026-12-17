@@ -2,9 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // Fresh angle away from the saturated bingo/soup/casserole/caps-lock/pie
 // entries: a sweet opening, a specific daily visitor, then Grandma's
-// gentle guilt-trip punchline as the final beat. One read, 113/120 chars.
+// gentle guilt-trip punchline as the final beat. One read, 116/120 chars.
 const entry =
-  "Sweetie, the neighbor's cat visits my porch every day, so I named him after you—now at least one of you shows up.";
+  "Sweetie, the neighbor's cat comes by every morning, so I named him after you—now at least one of you still shows up.";
 
 if (
   entry.length < 1 ||
